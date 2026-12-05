@@ -1,4 +1,6 @@
 posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,german_level,source_url,skills
+144,"Werkstudent für den Bereich Officemanagement Richter Baustoffe GmbH Hamburg, Lübeck",Richter Baustoffe GmbH,Bergedorf,2026-12-04,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004113213-S,"Excel, KI / GenAI, MS Office / M365"
+143,Working Student – A320 Family Programme Management & Digitalization Support (d/f/m),Airbus Operations GmbH,Hamburg-Mitte,2026-12-04,it_ops,not_stated,20,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-988382996-S,KI / GenAI
 140,Werkstudent*in Organisations- und Prozessentwicklung (m/w/d),Hamburg Port Authority AÖR,Hamburg-Mitte,2026-12-01,other,hybrid,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20965-2389400-S,"BI / Reporting, MS Office / M365"
 141,Werkstudent/in (m/w/d) im Team Kreditbanken und Spezialinstitute II,Deutsche Bundesbank Zentrale,Hamburg-Mitte,2026-12-01,other,hybrid,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/20083-1659847-1-S,Excel
 142,Werkstudent/in Webdesign,GOS Ges. f.Ortsentwicklung und Stadterneuerung mbH,Hamburg-Mitte,2026-12-01,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004096423-S,"HTML / CSS, JavaScript / TypeScript, PHP"
@@ -7,7 +9,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 137,Werkstudent (m/w/d) International Sales,secunet Security Networks AG,Hamburg-Nord,2026-11-30,other,hybrid,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2375785-S,"Excel, IT-Security, MS Office / M365"
 136,Werkstudent:in (m/w/d) Bauleitung – Neubau Grundschule Bad Nenndorf,ED. ZÜBLIN AG,Seevetal,2026-11-30,other,not_stated,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-3993-S,
 135,Werkstudent:in in der Bauleitung (m/w/d),ED. ZÜBLIN AG,Hamburg-Mitte,2026-11-30,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4555-S,MS Office / M365
-132,Werkstudent (m/w/d) KI-Agenten & Multi-Agenten-Systeme im HR,Telefónica Germany GmbH & Co. OHG,Hamburg-Mitte,2026-11-27,data,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16470-44597953-1126-S,"Azure, KI / GenAI, Python, SAP"
 133,Working Student (d/f/m) – Data Analytics in Master Data Governance,Airbus Operations GmbH,Hamburg-Nord,2026-11-26,data,not_stated,20,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-986706452-S,"BI / Reporting, Python, R"
 131,Werkstudent Agile Transformation (m/w/d),E.ON Grid Solutions GmbH,Hamburg-Mitte,2026-11-25,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1118-1-S,"Agile / Scrum, MS Office / M365"
 127,Praktikant / Werkstudent Digitalisierung und Innovation Public Services (m/w/d),BearingPoint GmbH,Hamburg-Mitte,2026-11-23,it_ops,hybrid,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004058268-S,
@@ -17,7 +18,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 123,Werkstudent (m/w/d) - Veranstaltungsmanagement,Fagron GmbH,Glinde,2026-11-19,other,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004042206-S,"Excel, MS Office / M365"
 124,Werkstudent (m/w/d) Fund Annual Reports,HANSAINVEST -Hanseatische Investment-GmbH,Hamburg-Nord,2026-11-19,other,hybrid,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004041067-S,
 119,Werkstudent (w/m/d) A320 Family FCO AI Implementation & Process Automation,Airbus Operations GmbH,Hamburg-Mitte,2026-11-18,data,not_stated,18,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-984545506-S,"KI / GenAI, Python"
-121,Werkstudent:in (w/m/d) im Vertrieb,M.T.R Enterprises GmbH,Wandsbek,2026-11-18,other,not_stated,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208715716-S,Excel
 120,Werkstudent:in Personalmanagement Nachwuchskräfte (m/w/d),EDEKA IT Stiftung & Co. OHG,Hamburg-Nord,2026-11-18,other,hybrid,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/13334-00005f68a04001-S,"Excel, MS Office / M365, SAP"
 111,Werkstudent DevOps Engineering (w/m/d),Capgemini,Hamburg-Nord,2026-11-17,software,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-288182-S,"CI/CD, Docker / Kubernetes, KI / GenAI"
 110,Werkstudent (m/w/d) Portfoliosteuerung mit Schwerpunkt Data-Automation,SIGNAL IDUNA,Hamburg-Nord,2026-11-16,data,not_stated,,B2,https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5001645150-S,"Agile / Scrum, BI / Reporting, KI / GenAI, Python, SQL"
@@ -37,7 +37,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 20,Working Student Global Marketing (m/f/d),Nexperia Germany GmbH,Eimsbüttel,2026-10-26,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003914948-S,"BI / Reporting, Excel, KI / GenAI"
 21,Working Student Quality Department (f/m/d),PlantaCorp GmbH,Altona,2026-10-23,other,not_stated,20,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003905173-S,MS Office / M365
 25,Werkstudent Non Food Warensteuerung (m/w/d),Tchibo GmbH,Hamburg-Nord,2026-10-22,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-35055_59644-1-S,"Excel, KI / GenAI, MS Office / M365"
-23,Werkstudent Social Media und Content Creation (m/w/d),E.ON Grid Solutions GmbH,Hamburg-Mitte,2026-10-22,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-844-1-S,
 26,Vollzeitpraktikant/ Werkstudent KIS Competence Center (w/m/d),Asklepios IT-Services Hamburg GmbH,Hamburg-Mitte,2026-10-20,it_ops,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2359966-S,
 29,Werkstudent / Studentische Aushilfe Service und Logistik (m/w/d),Bauhaus AG,Hamburg-Nord,2026-10-15,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/14011-44508386-1014-S,
 30,Werkstudent Business Intelligence & Data Analytics - BI Reporting maxingvest (m/w/d),Tchibo GmbH,Hamburg-Mitte,2026-10-14,data,hybrid,,B2,https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-35011_59546-1-S,"BI / Reporting, KI / GenAI, Power Platform, Python, SQL"
@@ -57,8 +56,8 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 51,Werkstudent Sales Development (m/w/d),Comdesk GmbH,Hamburg,2026-08-21,other,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003578335-S,
 53,Werkstudent (m/w/d) im Qualitätsmanagement,CHEFS CULINAR Nord GmbH & Co. KG,Eimsbüttel,2026-08-19,other,not_stated,20,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003568026-S,
 58,Werkstudent Sales & Marketing (w/m/d),PlantaCorp GmbH,Altona,2026-08-05,other,not_stated,20,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003495939-S,"KI / GenAI, MS Office / M365"
-56,Werkstudent*in Produktmanagement (m/w/d),ENQT GmbH,Hamburg-Mitte,2026-08-05,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20279-k62365.1101-S,Netzwerke
-55,Werkstudent*in Technische Dokumentation (m/w/d),ENQT GmbH,Hamburg-Mitte,2026-08-05,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20279-k62365.1110-S,Netzwerke
+56,Werkstudent*in Produktmanagement (m/w/d),ENQT GmbH,Hamburg-Mitte,2026-08-05,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20279-k62365.1123-S,Netzwerke
+55,Werkstudent*in Technische Dokumentation (m/w/d),ENQT GmbH,Hamburg-Mitte,2026-08-05,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20279-k62365.1124-S,Netzwerke
 57,Werkstudent*in Test Engineering & Messtechnik (m/w/d),ENQT GmbH,Hamburg-Mitte,2026-08-05,software,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20279-k62365.1113-S,Netzwerke
 59,Werkstudent (m/w/d) - Arbeitsrecht,Nexperia Germany GmbH,Eimsbüttel,2026-07-30,other,not_stated,18,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003470281-S,
 60,Werkstudent Elektrotechnik (m/w/d),TKMS ATLAS ELEKTRONIK GmbH,Wedel,2026-07-16,other,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16604-965412-008-S,Excel
@@ -80,7 +79,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 76,Werkstudent im HRBP Bereich für Operations (d/m/w),Airbus Operations GmbH,Hamburg-Mitte,2026-01-29,other,hybrid,18,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-919651015-S,Excel
 77,Working Student within Structure Team NextGeneration (d/f/m),Airbus Operations GmbH,Hamburg-Mitte,2026-01-29,other,not_stated,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-919432708-S,
 78,Master student in the field of innovative business management (d/f/m),Airbus Operations GmbH,Hamburg-Mitte,2026-01-05,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-909558829-S,"ETL / Data Engineering, JavaScript / TypeScript, KI / GenAI, Python"
-79,Werkstudent:in im Bereich Bahnbau für Verkehrsanlagen (m/w/d),SPETTMANN + KAHR GmbH & Co. KG,Bergedorf,2025-12-16,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002310049-S,MS Office / M365
 80,Working Student Single Aisle Industrial System Evolution (d/f/m),Airbus Operations GmbH,Hamburg-Mitte,2025-10-28,other,not_stated,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-888137087-S,
 81,Werkstudent (m/w/d) im Bereich E-Commerce / Shopify,Repair First Haake GmbH,Eimsbüttel,2025-10-24,other,hybrid,20,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1002049518-S,KI / GenAI
 82,Werkstudent Projektmanagement Engineering (d/m/w),Airbus Operations GmbH,Hamburg-Mitte,2025-10-15,other,hybrid,18,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-883994072-S,"BI / Reporting, KI / GenAI"
