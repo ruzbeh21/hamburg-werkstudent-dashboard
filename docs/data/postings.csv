@@ -1,4 +1,9 @@
 posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,german_level,source_url,skills
+152,Werkstudent (w/m/d) Sleeve Development Air Springs,Vibracoustic SE & Co. KG,Harburg,2026-12-09,other,not_stated,,B2,https://www.arbeitsagentur.de/jobsuche/jobdetail/13892-3158933_4113994-S,"KI / GenAI, MS Office / M365"
+151,Werkstudent Programs (m/w/d),Rheinmetall AG,Eimsbüttel,2026-12-09,other,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/15939-BB-636331-7878-8043-S,"BI / Reporting, Excel, Jira / Confluence, MS Office / M365"
+150,Werkstudent:in (m/w/d) im Hochbau,ED. ZÜBLIN AG,Seevetal,2026-12-09,other,not_stated,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4934-S,
+154,Werkstudent:in IT Service Management (m/w/d),EDEKA IT Stiftung & Co. OHG,Hamburg-Nord,2026-12-09,it_ops,hybrid,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/13334-00005f695c2001-S,ITIL / IT-Service-Mgmt
+153,Werkstudentin Mobilität (a*),Hamburger Energienetze GmbH,Wandsbek,2026-12-09,other,hybrid,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/13755-44619828-128-S,"Excel, MS Office / M365"
 148,Praktikant:in / Werkstudent:in Risikomanagement (w/m/d),PricewaterhouseCoopers GmbH WPG,Hamburg-Mitte,2026-12-08,other,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988999001-S,KI / GenAI
 147,Werkstudent (w/m/d) Studierendenservice,Asklepios Medical School GmbH Personalabteilung,Hamburg-Mitte,2026-12-08,other,not_stated,15,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2393634-S,MS Office / M365
 149,Werkstudent IT Consulting Land & Special Operations (m/w/d),BWI GmbH,Altona,2026-12-08,it_ops,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/13509-00002111a9d001-S,MS Office / M365
@@ -13,7 +18,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 139,Werkstudent (m/w/d) Informationssicherheit,secunet Security Networks AG,Hamburg-Nord,2026-11-30,it_ops,hybrid,20,B2,https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2286890-S,"IT-Security, MS Office / M365"
 137,Werkstudent (m/w/d) International Sales,secunet Security Networks AG,Hamburg-Nord,2026-11-30,other,hybrid,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2375785-S,"Excel, IT-Security, MS Office / M365"
 136,Werkstudent:in (m/w/d) Bauleitung – Neubau Grundschule Bad Nenndorf,ED. ZÜBLIN AG,Seevetal,2026-11-30,other,not_stated,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-3993-S,
-135,Werkstudent:in in der Bauleitung (m/w/d),ED. ZÜBLIN AG,Hamburg-Mitte,2026-11-30,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4555-S,MS Office / M365
 133,Working Student (d/f/m) – Data Analytics in Master Data Governance,Airbus Operations GmbH,Hamburg-Nord,2026-11-26,data,not_stated,20,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-986706452-S,"BI / Reporting, Python, R"
 131,Werkstudent Agile Transformation (m/w/d),E.ON Grid Solutions GmbH,Hamburg-Mitte,2026-11-25,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1118-1-S,"Agile / Scrum, MS Office / M365"
 127,Praktikant / Werkstudent Digitalisierung und Innovation Public Services (m/w/d),BearingPoint GmbH,Hamburg-Mitte,2026-11-23,it_ops,hybrid,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004058268-S,
@@ -36,7 +40,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 7,Werkstudent (m/w/d) OneFinance Programm,Körber Global Business Services GmbH,Hamburg-Mitte,2026-10-31,other,hybrid,,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/14470-44542178-1030-S,Excel
 10,Werkstudent Vertrieb (m/w/d),FERCHAU GmbH,Hamburg-Mitte,2026-10-30,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-519445_JB5304994-S,MS Office / M365
 16,Werkstudent Digital Workplace & IT Service Management (m/w/d),Tchibo GmbH,Hamburg-Nord,2026-10-29,it_ops,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-35136_59613-1-S,"ITIL / IT-Service-Mgmt, Jira / Confluence, KI / GenAI"
-12,Werkstudent*in IT-Sicherheit (m/w/d),Secunet Security Networks AG,Hamburg-Nord,2026-10-29,it_ops,not_stated,20,B2,https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100708097-S,"IT-Security, MS Office / M365"
 20,Working Student Global Marketing (m/f/d),Nexperia Germany GmbH,Eimsbüttel,2026-10-26,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003914948-S,"BI / Reporting, Excel, KI / GenAI"
 21,Working Student Quality Department (f/m/d),PlantaCorp GmbH,Altona,2026-10-23,other,not_stated,20,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003905173-S,MS Office / M365
 25,Werkstudent Non Food Warensteuerung (m/w/d),Tchibo GmbH,Hamburg-Nord,2026-10-22,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-35055_59644-1-S,"Excel, KI / GenAI, MS Office / M365"
@@ -67,7 +70,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 61,Werkstudent (d/m/w) im Bereich Prozessplanung,Airbus Operations GmbH,Hamburg-Mitte,2026-07-08,other,not_stated,18,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-956069658-S,
 62,Werkstudent Buchhaltung / Finance (w/m/d),PlantaCorp GmbH,Altona,2026-07-01,other,not_stated,20,B2,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003313035-S,MS Office / M365
 63,Working student (d/f/m) within product life cycle management,Airbus Operations GmbH,Hamburg-Mitte,2026-06-19,other,not_stated,20,,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-952476079-S,"Google Cloud, KI / GenAI, Python"
-64,Working Student (m/f/d) – Wafer Process Development and Design,Nexperia Germany GmbH,Eimsbüttel,2026-06-02,other,not_stated,18,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003167163-S,MS Office / M365
 65,Working Student Procurement Strategy (d/f/m),Airbus Defence and Space GmbH,Hamburg-Mitte,2026-05-08,other,not_stated,20,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-944602865-S,
 67,Werkstudent (m/w/d) in der Steuerberatung,Solidaris Treuhand GmbH,Hamburg-Mitte,2026-04-16,other,hybrid,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001249635-S,MS Office / M365
 68,Werkstudent (m/w/d) in der Wirtschaftsprüfung,Solidaris Revisions GmbH,Hamburg-Mitte,2026-04-16,other,hybrid,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1001249624-S,MS Office / M365
