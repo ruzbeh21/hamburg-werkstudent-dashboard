@@ -1,4 +1,5 @@
 posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,german_level,source_url,skills
+172,Werkstudent HR Personalmanagement (w/m/d),E.ON Grid Solutions GmbH,Hamburg-Mitte,2026-12-23,other,not_stated,37,,https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1789-1-S,"Excel, MS Office / M365"
 169,Werkstudent (w/m/d) Augenklinik,Asklepios Kliniken Hamburg GmbH ASK Barmbek,Hamburg-Nord,2026-12-21,other,not_stated,8,,https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2399916-S,"KI / GenAI, MS Office / M365"
 171,Werkstudent:in (w/m/d) - Projektarbeit in den Lebenszyklen von Immobilien- und Infrastrukturprojekte,PD - Berater der öffentlichen Hand GmbH,Hamburg-Mitte,2026-12-21,it_ops,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/21008-2402111-S,"Agile / Scrum, Excel, KI / GenAI, MS Office / M365"
 170,Werkstudent:in für Bereichssteuerung – Billing and Finance Operations (w/m/d),E.ON Energy Solutions GmbH,Hamburg-Nord,2026-12-21,other,not_stated,,C2,https://www.arbeitsagentur.de/jobsuche/jobdetail/12728-1741-1-S,"BI / Reporting, Excel, Power BI"
@@ -16,7 +17,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 155,Werkstudent:in ITSM-Consulting Public Sector (all ge (m/w/d),]init[ AG,Hamburg-Mitte,2026-12-10,other,not_stated,20,C2,https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-3a65ad72_JB5319228-S,"Excel, ITIL / IT-Service-Mgmt, Jira / Confluence, MS Office / M365"
 152,Werkstudent (w/m/d) Sleeve Development Air Springs,Vibracoustic SE & Co. KG,Harburg,2026-12-09,other,not_stated,,B2,https://www.arbeitsagentur.de/jobsuche/jobdetail/13892-3158933_4113994-S,"KI / GenAI, MS Office / M365"
 150,Werkstudent:in (m/w/d) im Hochbau,ED. ZÜBLIN AG,Seevetal,2026-12-09,other,not_stated,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20506-4934-S,
-154,Werkstudent:in IT Service Management (m/w/d),EDEKA IT Stiftung & Co. OHG,Hamburg-Nord,2026-12-09,it_ops,hybrid,20,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/13334-00005f695c2001-S,ITIL / IT-Service-Mgmt
 153,Werkstudentin Mobilität (a*),Hamburger Energienetze GmbH,Wandsbek,2026-12-09,other,hybrid,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/13755-44619828-128-S,"Excel, MS Office / M365"
 148,Praktikant:in / Werkstudent:in Risikomanagement (w/m/d),PricewaterhouseCoopers GmbH WPG,Hamburg-Mitte,2026-12-08,other,hybrid,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/18989-988999001-S,KI / GenAI
 147,Werkstudent (w/m/d) Studierendenservice,Asklepios Medical School GmbH Personalabteilung,Hamburg-Mitte,2026-12-08,other,not_stated,15,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/20456-2393634-S,MS Office / M365
@@ -44,7 +44,6 @@ posting_id,title,company,district,posted_date,role_category,work_mode,hours_max,
 7,Werkstudent (m/w/d) OneFinance Programm,Körber Global Business Services GmbH,Hamburg-Mitte,2026-10-31,other,hybrid,,mentioned,https://www.arbeitsagentur.de/jobsuche/jobdetail/14470-44542178-1030-S,Excel
 10,Werkstudent Vertrieb (m/w/d),FERCHAU GmbH,Hamburg-Mitte,2026-10-30,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-519445_JB5327105-S,MS Office / M365
 16,Werkstudent Digital Workplace & IT Service Management (m/w/d),Tchibo GmbH,Hamburg-Nord,2026-10-29,it_ops,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-35136_59613-1-S,"ITIL / IT-Service-Mgmt, Jira / Confluence, KI / GenAI"
-12,Werkstudent*in IT-Sicherheit (m/w/d),Secunet Security Networks AG,Hamburg-Nord,2026-10-29,it_ops,not_stated,20,B2,https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100708097-S,"IT-Security, MS Office / M365"
 20,Working Student Global Marketing (m/f/d),Nexperia Germany GmbH,Eimsbüttel,2026-10-26,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003914948-S,"BI / Reporting, Excel, KI / GenAI"
 25,Werkstudent Non Food Warensteuerung (m/w/d),Tchibo GmbH,Hamburg-Nord,2026-10-22,other,not_stated,,C1,https://www.arbeitsagentur.de/jobsuche/jobdetail/11937-35055_59644-1-S,"Excel, KI / GenAI, MS Office / M365"
 29,Werkstudent / Studentische Aushilfe Service und Logistik (m/w/d),Bauhaus AG,Hamburg-Nord,2026-10-15,other,not_stated,,,https://www.arbeitsagentur.de/jobsuche/jobdetail/14011-44508386-1014-S,
